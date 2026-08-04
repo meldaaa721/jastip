@@ -1,0 +1,238 @@
+/* Layout Global Dashboard & Sidebar */
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f4f7fe;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Sidebar Styles */
+.sidebar {
+  width: 250px;
+  background: #ffffff;
+  padding: 1.8rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-right: 1px solid #f1f5f9;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #ff4500;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.logo span {
+  color: #1b2559;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-menu li {
+  margin-bottom: 0.5rem;
+}
+
+.sidebar-menu a {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.8rem 1rem;
+  color: #a3edda;
+  color: #64748b;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  border-radius: 12px;
+  transition: all 0.2s ease;
+}
+
+.sidebar-menu a:hover,
+.sidebar-menu a.active {
+  background: #fff0eb;
+  color: #ff4500;
+}
+
+/* Main Content Area */
+.main-content {
+  flex: 1;
+  padding: 2rem;
+}
+
+.page-title h2 {
+  color: #1b2559;
+  font-weight: 800;
+  font-size: 1.6rem;
+  margin: 0 0 0.3rem 0;
+}
+
+.page-title p {
+  color: #a0aec0;
+  font-size: 0.88rem;
+  margin: 0;
+}
+
+/* Grid Top Stat Cards */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.2rem;
+  margin-top: 1.5rem;
+}
+
+.stat-card {
+  background: #ffffff;
+  padding: 1.2rem 1.5rem;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.02);
+  border: 1px solid #f1f5f9;
+  text-decoration: none;
+}
+
+/* Efek Klik pada Stat Card */
+.stat-card.clickable {
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.stat-card.clickable:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.06);
+  border-color: #ffd8cc;
+}
+
+.stat-card h3 {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #1b2559;
+  margin: 0;
+}
+
+.stat-card p {
+  font-size: 0.8rem;
+  color: #64748b;
+  margin: 0.2rem 0 0 0;
+  font-weight: 600;
+}
+
+.icon-box {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+}
+
+.icon-box.red { background: #ffe4e6; color: #e11d48; }
+.icon-box.blue { background: #e0f2fe; color: #0284c7; }
+.icon-box.green { background: #dcfce7; color: #16a34a; }
+.icon-box.yellow { background: #fef3c7; color: #d97706; }
+
+/* Table Container */
+.table-container {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.02);
+  border: 1px solid #f1f5f9;
+  margin-top: 1.8rem;
+}
+
+.table-container h3 {
+  color: #1b2559;
+  margin: 0 0 1rem 0;
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th {
+  color: #475569;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-align: left;
+  padding: 0.8rem 0.5rem;
+  border-bottom: 2px solid #f1f5f9;
+}
+
+table td {
+  padding: 0.9rem 0.5rem;
+  color: #1b2559;
+  font-size: 0.88rem;
+  border-bottom: 1px solid #f8fafc;
+}
+
+.badge {
+  padding: 0.35rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  display: inline-block;
+}
+
+.badge-diproses { background: #ffe4e6; color: #e11d48; }
+.badge-dikirim { background: #e0f2fe; color: #0284c7; }
+.badge-selesai { background: #dcfce7; color: #16a34a; }
+
+.btn-outline-sm {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  color: #334155;
+  padding: 0.35rem 0.8rem;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.2s ease;
+}
+
+.btn-outline-sm:hover {
+  background: #1b2559;
+  color: #ffffff;
+  border-color: #1b2559;
+}
+
+.see-all-link {
+  margin-top: 1.2rem;
+}
+
+.see-all-link a {
+  color: #1b2559;
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.see-all-link a:hover {
+  color: #ff4500;
+}
+
+.empty-table {
+  text-align: center;
+  color: #a0aec0;
+  padding: 2rem !important;
+}
+
+/* Badge Warna Status Jastiper */
+.badge-status-baru { background: #fef3c7; color: #d97706; }
+.badge-status-dikirim { background: #dcfce7; color: #16a34a; }
+.badge-status-dibatalkan { background: #fee2e2; color: #dc2626; }

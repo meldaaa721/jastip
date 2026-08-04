@@ -1,0 +1,235 @@
+/* RESET & BASE STYLES */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #fafbfd;
+  color: #2d3748;
+  padding: 0 5%;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 24px;
+}
+
+.logo-icon {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 8px;
+  font-size: 20px;
+}
+
+.logo-text {
+  color: #ff3366;
+}
+
+.logo-text span {
+  color: #2d3748;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #4a5568;
+  font-weight: 600;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.nav-links a.active, .nav-links a:hover {
+  color: #ff3366;
+}
+
+.auth-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn-login {
+  text-decoration: none;
+  padding: 8px 24px;
+  border: 2px solid #38bdf8;
+  color: #0284c7;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+.btn-login:hover {
+  background-color: #f0f9ff;
+}
+
+.btn-register {
+  text-decoration: none;
+  padding: 8px 24px;
+  background: linear-gradient(90deg, #ff3366, #ff5e62);
+  color: white;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 14px;
+  box-shadow: 0 4px 10px rgba(255, 51, 102, 0.3);
+}
+
+/* HERO SECTION */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 0 60px;
+}
+
+.hero-content {
+  max-width: 50%;
+}
+
+.hero-content h1 {
+  font-size: 44px;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn-primary {
+  text-decoration: none;
+  padding: 12px 28px;
+  background: linear-gradient(90deg, #ff3366, #ff8c42);
+  color: white;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  box-shadow: 0 4px 12px rgba(255, 51, 102, 0.3);
+}
+
+.btn-secondary {
+  text-decoration: none;
+  padding: 12px 28px;
+  border: 2px solid #38bdf8;
+  color: #0284c7;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.hero-image {
+  max-width: 45%;
+}
+
+.hero-image img {
+  width: 100%;
+  height: auto;
+}
+
+/* KATEGORI POPULER */
+.categories-section {
+  padding: 40px 0 60px;
+}
+
+.categories-section h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 25px;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 20px;
+}
+
+.category-card {
+  background: #ffffff;
+  border: 1px solid #f1f5f9;
+  border-radius: 12px;
+  padding: 25px 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.category-card .icon {
+  font-size: 30px;
+  color: #ff3366;
+}
+
+/* Khusus warna ikon sepatu & elektronik menyesuaikan variasi */
+.category-card:nth-child(3) .icon,
+.category-card:nth-child(5) .icon {
+  color: #0284c7;
+}
+
+.category-card span {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+/* RESPONSIVE DESIGN (HP & Tablet) */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .hero-content {
+    max-width: 100%;
+    margin-bottom: 30px;
+  }
+  
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-image {
+    max-width: 80%;
+  }
+}

@@ -1,0 +1,99 @@
+/* Styling Khusus Halaman Riwayat Pesanan */
+
+/* Heading & Subtitle Fix Warna */
+.page-title h2 {
+  color: #1b2559;
+  font-weight: 800;
+  font-size: 1.6rem;
+  margin-bottom: 0.3rem;
+}
+
+.page-title p {
+  color: #64748b !important; /* Abu-abu kontras, tidak pudar lagi */
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+/* Container Tabel Card Putih */
+.table-container {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+  border: 1px solid #f1f5f9;
+  margin-top: 1.5rem;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Header Tabel yang Jelas */
+table th {
+  color: #334155 !important; /* Warna navy gelap tegas */
+  font-weight: 700;
+  font-size: 0.88rem;
+  text-align: left;
+  padding: 1rem 0.8rem;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+table td {
+  padding: 1rem 0.8rem;
+  color: #2b3674;
+  font-size: 0.88rem;
+  border-bottom: 1px solid #f8fafc;
+}
+
+/* Badge Status */
+.badge {
+  padding: 0.35rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  display: inline-block;
+}
+
+.badge-diproses { 
+  background: #ffe4e6; 
+  color: #e11d48; 
+}
+
+.badge-dikirim { 
+  background: #e0f2fe; 
+  color: #0284c7; 
+}
+
+.badge-selesai { 
+  background: #dcfce7; 
+  color: #16a34a; 
+}
+
+/* Pesan Jika Data Kosong */
+.empty-state {
+  text-align: center;
+  color: #a0aec0;
+  padding: 2.5rem !important;
+  font-weight: 500;
+}
+
+/* Tombol Detail */
+.btn-outline-sm {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  color: #334155;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-outline-sm:hover {
+  background: #1b2559;
+  color: #ffffff;
+  border-color: #1b2559;
+}

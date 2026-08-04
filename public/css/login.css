@@ -1,0 +1,69 @@
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Hiasan Gelombang & Dot Pink/Biru di Background */
+.login-container::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: 
+    radial-gradient(#ff80ab 15%, transparent 16%) 0 0/20px 20px,
+    radial-gradient(#80deea 15%, transparent 16%) 10px 10px/20px 20px;
+  opacity: 0.15;
+  pointer-events: none;
+}
+
+.login-container::after {
+  content: "";
+  position: absolute;
+  bottom: -50px; right: -50px;
+  width: 300px; height: 300px;
+  background: #00bcd4;
+  border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+  opacity: 0.8;
+  z-index: 1;
+}
+
+.login-card {
+  background: var(--white);
+  padding: 3rem 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+  border: 1px solid #f0f0f0;
+}
+
+.login-card h2 { font-size: 1.6rem; color: #1a202c; font-weight: 800; }
+.login-card p { color: #a0aec0; font-size: 0.85rem; margin-top: 0.3rem; margin-bottom: 2rem; }
+
+.form-group { text-align: left; margin-bottom: 1.2rem; }
+.form-group label { display: block; font-size: 0.8rem; font-weight: 700; margin-bottom: 0.4rem; color: #4a5568; }
+
+.input-wrapper { position: relative; }
+.input-wrapper input {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  outline: none;
+  font-size: 0.9rem;
+}
+.input-wrapper i {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #a0aec0;
+}
