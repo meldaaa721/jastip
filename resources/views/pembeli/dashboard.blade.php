@@ -1,5 +1,14 @@
 @extends('layouts.app')
 
+{{--
+  View: pembeli/dashboard.blade.php
+  --------------------------------
+  Buyer dashboard showing quick stats and recent orders. All stat cards
+  are links to relevant pages so buttons are interactive and navigable.
+
+  Note: Controllers provide the $orders and totals used in this view.
+--}}
+
 @section('title', 'Dashboard Pembeli')
 
 @push('styles')

@@ -1,5 +1,13 @@
 @extends('layouts.app')
 
+{{--
+  View: pembeli/pembayaran.blade.php
+  ----------------------------------
+  Lightweight payment page showing order summary and a mock payment form.
+  For production integrate with a real payment gateway and replace the
+  simple GET form with proper POST endpoints and CSRF protection.
+--}}
+
 @section('title', 'Pembayaran')
 
 @push('styles')

@@ -1,9 +1,20 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="id">
+<!--
+  View: welcome.blade.php
+  -----------------------
+  Purpose: Simple Blade landing view used as a lightweight welcome page.
+  It contains the hero, navbar and category cards. For the full mockup see
+  resources/views/home.blade.php which contains the integrated JASTIP HUB UI.
+
+  Note: Keep presentation logic in views and push heavier logic into
+  controllers. Replace hard-coded image URLs with asset()/storage links
+  when moving to production.
+-->
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>JastipKu - Titip Belanja Jadi Lebih Mudah</title>
+  <title>JastipHub - Titip Belanja Jadi Lebih Mudah</title>
   <!-- Google Fonts: Inter / Poppins -->
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
   <!-- FontAwesome untuk ikon kategori -->
@@ -15,8 +26,8 @@
   <!-- NAVBAR -->
   <header class="navbar">
     <div class="logo">
-      <span class="logo-icon">J</span>
-      <span class="logo-text">Jastip<span>Ku</span></span>
+      <img src="{{ asset('img/LJ-bruh.png') }}" alt="logo JastipHub" class="logo-image">
+      <span class="brand-text">JASTIP HUB</span>
     </div>
     <nav class="nav-links">
       <a href="#" class="active">Beranda</a>
@@ -34,7 +45,7 @@
   <section class="hero">
     <div class="hero-content">
       <h1>Titip Belanja<br>Jadi Lebih Mudah</h1>
-      <p>JastipKu membantu kamu mendapatkan barang impian dengan mudah dan terpercaya.</p>
+      <p>JastipHub membantu kamu mendapatkan barang impian dengan mudah dan terpercaya.</p>
       <div class="hero-buttons">
         <a href="#" class="btn-primary">Buat Pesanan</a>
         <a href="#" class="btn-secondary">Daftar Jastiper</a>
@@ -42,7 +53,7 @@
     </div>
     <div class="hero-image">
       <!-- Kamu bisa mengganti URL gambar ini dengan ilustrasi kamu sendiri -->
-      <img src="https://img.freepik.com/free-vector/online-shopping-concept-illustration_114360-1084.jpg" alt="Ilustrasi JastipKu">
+      <img src="https://img.freepik.com/free-vector/online-shopping-concept-illustration_114360-1084.jpg" alt="Ilustrasi JastipHub">
     </div>
   </section>
 

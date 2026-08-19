@@ -1,5 +1,13 @@
 @extends('layouts.app')
 
+{{--
+  View: jastiper/dashboard.blade.php
+  ---------------------------------
+  Jastiper-facing dashboard listing incoming orders. Forms submit to
+  OrderController@updateStatus via route jastiper.pesanan.update.
+  The action hidden field indicates accept/reject behavior handled in controller.
+--}}
+
 @section('title', 'Dashboard Jastiper')
 
 @push('styles')

@@ -5,6 +5,19 @@ namespace App\Http\Controllers;
 use App\Models\Order;
 use Illuminate\Http\Request;
 
+/**
+ * OrderController
+ * ----------------
+ * Handles buyer and jastiper dashboard pages and order lifecycle actions.
+ * Business logic should live here; presentation belongs in Blade views.
+ * Methods:
+ * - dashboard() -> buyer dashboard
+ * - riwayat()  -> buyer order history
+ * - pembayaran() -> payment page for latest order
+ * - store() -> create new order request
+ * - jastiperDashboard() -> jastiper view of orders
+ * - updateStatus() -> update order status by jastiper
+ */
 class OrderController extends Controller
 {
     // Halaman Dashboard Pembeli

@@ -1,0 +1,115 @@
+/*
+ JASTIP HUB — Mockup styles (light, corporate, accessible)
+ ---------------------------------------------------------
+ Purpose: Central stylesheet for the JASTIP HUB mockup. It uses CSS
+ custom properties (variables) so themes can be changed from a single
+ place. The file defines layout, components (topbar, sidebar, cards),
+ and responsive rules to demonstrate how the mockup adapts to mobile.
+
+ Notes:
+ - For production, consider splitting into smaller files and using
+   a build step (Laravel Mix / Vite) for caching and cache-busting.
+ - Keep color variables in :root to allow easy theming.
+ */
+:root{
+  --bg-start:#e6fbff; /* light electric blue */
+  --bg-end:#fff4e6;   /* light orange */
+  --card:#ffffff;
+  --white:#ffffff;
+  --primary:#0077ff; /* electric blue */
+  --accent:#ff7a00; /* orange/jingga */
+  --muted:#6b7280;
+  --glass: rgba(255,255,255,0.85);
+  --shadow: 0 8px 30px rgba(12,24,40,0.08);
+  --radius:10px;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0;background:linear-gradient(160deg,var(--bg-start),var(--bg-end));color:#0b1720}
+.app-bg{min-height:100vh;display:flex;flex-direction:column}
+.topbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;padding:14px 28px;background:linear-gradient(180deg,rgba(255,255,255,0.85),rgba(255,255,255,0.6));backdrop-filter: blur(6px);box-shadow:0 1px 0 rgba(15,23,42,0.04)}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:34px;height:34px;object-fit:contain;border-radius:6px}
+.brand-text{font-weight:700;color:var(--primary);letter-spacing:0.6px}
+.topnav{display:flex;gap:18px;align-items:center}
+.topnav a{text-decoration:none;font-weight:600}
+.topnav a:hover{color:var(--primary)}
+.top-actions{display:flex;align-items:center;gap:10px}
+.profile{display:flex;align-items:center;gap:10px}
+.profile-avatar{width:40px;height:40px;border-radius:10px;background:linear-gradient(180deg,var(--primary),#00a3ff);color:white;display:flex;align-items:center;justify-content:center;font-weight:700}
+.icon-btn{background:transparent;border:0;padding:8px;cursor:pointer;position:relative}
+.icon-btn .badge{position:absolute;top:6px;right:6px;background:#ff4d4f;color:#fff;font-size:11px;padding:3px 6px;border-radius:10px}
+.logout{background:transparent;border:1px solid rgba(15,23,42,0.06);padding:8px 12px;border-radius:8px;cursor:pointer}
+.hamburger{display:none}
+
+.layout{display:grid;grid-template-columns:260px 1fr 320px;gap:22px;padding:22px}
+.sidebar{background:transparent;padding:12px;border-radius:12px;height:calc(100vh - 110px);position:sticky;top:86px}
+.menu{list-style:none;padding:8px;margin:0;display:flex;flex-direction:column;gap:6px}
+.menu-item{padding:10px;border-radius:8px;color:#08363a;font-weight:600;cursor:pointer}
+.menu-item.active{background:linear-gradient(90deg,rgba(15,107,103,0.12),rgba(20,143,134,0.06));box-shadow:var(--shadow)}
+.sidebar-bottom{margin-top:auto;padding:10px;color:var(--muted);font-weight:600}
+
+.main{min-height:600px}
+.card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:16px}
+.metric{padding:18px}
+.metric-title{color:var(--muted);font-weight:700;margin-bottom:8px}
+.metric-value{font-size:20px;font-weight:800;color:var(--primary)}
+
+.panel-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.filters{display:flex;gap:10px;align-items:center}
+.filters select,.filters input{padding:10px;border-radius:8px;border:1px solid rgba(11,23,32,0.06)}
+.primary{background:linear-gradient(90deg,var(--primary),var(--accent));color:#fff;border:0;padding:10px 12px;border-radius:8px;cursor:pointer;box-shadow:0 8px 18px rgba(0,120,255,0.12)}
+
+.table-wrap{overflow:auto;position:relative}
+.requests-table{width:100%;border-collapse:collapse;min-width:860px}
+.requests-table th{text-align:left;padding:12px;color:var(--muted);font-weight:700}
+.requests-table td{padding:14px;border-top:1px solid rgba(12,24,40,0.04)}
+.pill{display:inline-block;padding:6px 10px;border-radius:999px;font-weight:700;font-size:13px}
+.pill.pending{background:linear-gradient(90deg,#fff7ef,#fff1e6);color:#b35500}
+.pill.cancelled{background:linear-gradient(90deg,#fff1f3,#fff6f7);color:#b21f2d}
+.pill.inprogress{background:linear-gradient(90deg,#eefaf8,#e6fbfa);color:#0b8f80}
+.btn{padding:8px 10px;border-radius:8px;border:0;background:#eef2f6;cursor:pointer}
+.btn.outline{background:transparent;border:1px solid rgba(11,23,32,0.06)}
+.scroll-hint{position:absolute;right:12px;bottom:10px;color:var(--muted);font-weight:700}
+
+.grid-2{display:grid;grid-template-columns:1fr 360px;gap:16px;margin-top:16px}
+.map-card .map-placeholder{height:220px;border-radius:8px;background:linear-gradient(180deg,#e9f7fb, #f6fcff);display:flex;align-items:center;justify-content:center;color:var(--muted)}
+.how-it-works .steps{display:flex;gap:12px;align-items:center}
+.step{display:flex;gap:12px;align-items:center;padding:12px;border-radius:8px}
+.step .icon{width:44px;height:44px;border-radius:10px;background:linear-gradient(180deg,var(--primary),#00a3ff);color:white;display:flex;align-items:center;justify-content:center;font-weight:900}
+.muted{color:var(--muted);font-size:13px}
+
+.rightpanel{position:sticky;top:96px;height:calc(100vh - 120px);display:flex;flex-direction:column;gap:12px}
+.quick-actions .actions-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.profile-card .pc-head{display:flex;gap:12px;align-items:center}
+.avatar{width:48px;height:48px;border-radius:12px;background:linear-gradient(180deg,var(--primary),#00a3ff);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
+.pc-stats{display:flex;gap:16px;margin-top:12px}
+.insights .ins-row{display:flex;justify-content:space-between;padding:8px 0;border-top:1px dashed rgba(11,23,32,0.04)}
+
+.track-widget{position:fixed;right:22px;bottom:22px;width:360px;border-radius:12px;padding:14px;background:linear-gradient(180deg,#fff,#f9fffe);box-shadow:0 20px 50px rgba(9,22,24,0.12)}
+.track-body{display:flex;gap:8px;margin-top:6px}
+.track-body input{flex:1;padding:10px;border-radius:8px;border:1px solid rgba(11,23,32,0.06)}
+.progress-steps{display:flex;gap:6px;margin-top:10px}
+.progress-steps .step.small{flex:1;padding:8px;background:#f3f7f7;border-radius:8px;text-align:center;font-size:12px}
+.progress-steps .step.small.active{background:linear-gradient(90deg,var(--primary),var(--accent));color:white}
+
+/* Responsive */
+@media (max-width:1100px){
+  .layout{grid-template-columns:80px 1fr 300px}
+  .brand-text{display:none}
+  .topnav{display:none}
+  .hamburger{display:block}
+  .sidebar{width:80px}
+  .menu-item{padding:10px;text-align:center}
+  .grid-2{grid-template-columns:1fr}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  .how-it-works .steps{flex-direction:column}
+}
+@media (max-width:800px){
+  .layout{grid-template-columns:1fr;grid-auto-rows:auto}
+  .rightpanel{display:none}
+  .sidebar{display:none}
+  .hamburger{display:block}
+  .metrics{grid-template-columns:1fr}
+  .track-widget{right:8px;left:8px;width:auto}
+}

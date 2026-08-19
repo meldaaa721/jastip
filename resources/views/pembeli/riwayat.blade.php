@@ -1,5 +1,13 @@
 @extends('layouts.app')
 
+{{--
+  View: pembeli/riwayat.blade.php
+  --------------------------------
+  Displays buyer order history. This view performs small presentation logic
+  (e.g., calculating service fee) — keep heavier calculations in controllers
+  where necessary.
+--}}
+
 @section('title', 'Riwayat Pesanan')
 
 @push('styles')

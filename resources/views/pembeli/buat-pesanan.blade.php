@@ -1,5 +1,13 @@
 @extends('layouts.app')
 
+{{--
+  View: pembeli/buat-pesanan.blade.php
+  -----------------------------------
+  Simple form for buyers to create a new request/pesanan. The form posts
+  to OrderController@store (route pembeli.pesanan.store). Ensure CSRF token
+  is present and validation occurs in the controller.
+--}}
+
 @section('title', 'Buat Pesanan Baru')
 
 @push('styles')

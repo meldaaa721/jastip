@@ -5,6 +5,14 @@ namespace App\Http\Controllers;
 use App\Models\Order;
 use Illuminate\Http\Request;
 
+/**
+ * DashboardController (file named DashboardController.php)
+ * --------------------------------------------------------
+ * Contains order-related dashboard actions used by the pembeli (buyer).
+ * NOTE: The class here is named OrderController for historical reasons and
+ * implements dashboard/riwayat/store actions. Consider renaming the file or
+ * class for clarity in future refactoring.
+ */
 class OrderController extends Controller
 {
     // Menampilkan Dashboard

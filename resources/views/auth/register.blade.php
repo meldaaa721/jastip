@@ -1,5 +1,13 @@
 @extends('layouts.app')
 
+{{--
+  View: auth/register.blade.php
+  ----------------------------
+  Simple registration mockup. Currently posts to the GET /login route as a
+  placeholder. Replace with a proper registration endpoint and server-side
+  validation before using in production.
+--}}
+
 @section('title', 'Daftar - JastipKu')
 
 @push('styles')
